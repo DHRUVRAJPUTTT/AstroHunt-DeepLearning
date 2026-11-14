@@ -32,13 +32,13 @@ export function Sidebar() {
       {/* Logo */}
       <div className="p-4 border-b border-[#1e2a45]">
         <Link to="/" className="flex items-center gap-2.5">
-          <div className="p-1.5 rounded-xl bg-purple-500/15 shrink-0 border border-purple-500/30">
-            <Atom size={20} className="text-purple-400" />
+          <div className="p-1.5 rounded-xl bg-red-500/15 shrink-0 border border-red-500/30">
+            <Atom size={20} className="text-red-400" />
           </div>
           {!collapsed && (
             <div className="flex flex-col">
               <span className="text-base font-extrabold text-[#F5F7FF] tracking-tight whitespace-nowrap">
-                Astro<span className="text-purple-400">Hunt</span>
+                Astro<span className="text-red-400">Hunt</span>
               </span>
               <span className="text-[9px] text-[#9AA6C2] font-mono tracking-wider">
                 DEEP SPACE AI
@@ -62,7 +62,7 @@ export function Sidebar() {
                 transition-all duration-200 group
                 ${
                   isActive
-                    ? 'bg-purple-600/20 text-purple-300 border border-purple-500/30 shadow-sm'
+                    ? 'bg-red-600/20 text-red-300 border border-red-500/30 shadow-sm'
                     : 'text-[#9AA6C2] hover:text-[#F5F7FF] hover:bg-[#121A2E]'
                 }
               `}
@@ -72,7 +72,7 @@ export function Sidebar() {
               <Icon size={18} className="shrink-0" />
               {!collapsed && <span>{item.label}</span>}
               {isActive && (
-                <div className="ml-auto w-1.5 h-1.5 rounded-full bg-purple-400" />
+                <div className="ml-auto w-1.5 h-1.5 rounded-full bg-red-400" />
               )}
             </Link>
           );

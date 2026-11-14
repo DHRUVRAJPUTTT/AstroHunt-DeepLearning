@@ -106,7 +106,7 @@ export function AnalysisPage() {
       >
         <div>
           <h1 className="text-2xl font-bold text-[#F5F7FF] flex items-center gap-2">
-            <Telescope size={24} className="text-[#8B83FF]" />
+            <Telescope size={24} className="text-[#EF4444]" />
             Deep Space Celestial Classifier
           </h1>
           <p className="text-sm text-[#9AA6C2] mt-1">
@@ -131,10 +131,10 @@ export function AnalysisPage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4, delay: 0.05 }}
       >
-        <Card className="p-5 border border-purple-500/30 bg-gradient-to-r from-purple-900/10 via-transparent to-cyan-900/10">
+        <Card className="p-5 border border-red-500/30 bg-gradient-to-r from-red-900/10 via-transparent to-cyan-900/10">
           <div className="flex items-center justify-between mb-3">
             <div className="flex items-center gap-2">
-              <Sparkles size={16} className="text-purple-400" />
+              <Sparkles size={16} className="text-red-400" />
               <h2 className="text-sm font-semibold text-[#F5F7FF]">
                 Quick Test: Curated Celestial Datasets
               </h2>
@@ -156,7 +156,7 @@ export function AnalysisPage() {
 
               const colorClass =
                 preset.classType === 'BLACK_HOLE'
-                  ? 'text-purple-400'
+                  ? 'text-red-400'
                   : preset.classType === 'EXOPLANET'
                   ? 'text-cyan-400'
                   : preset.classType === 'STAR'
@@ -169,7 +169,7 @@ export function AnalysisPage() {
                   onClick={() => handleSelectPreset(preset)}
                   className={`p-3 rounded-xl text-left border transition-all ${
                     isSelected
-                      ? 'bg-[#182042] border-[#8B83FF] shadow-lg shadow-purple-600/20'
+                      ? 'bg-[#182042] border-[#EF4444] shadow-lg shadow-red-600/20'
                       : 'bg-[#101629] border-[#1e2a45] hover:border-[#2a3860] hover:bg-[#131b33]'
                   }`}
                 >
@@ -289,7 +289,7 @@ export function AnalysisPage() {
                 id="flux-column-select"
                 value={selectedColumn}
                 onChange={(e) => setSelectedColumn(e.target.value)}
-                className="w-full sm:w-64 px-3 py-2 bg-[#101629] border border-[#2a3352] rounded-lg text-sm text-[#F5F7FF] focus:outline-none focus:ring-2 focus:ring-[#8B83FF] focus:border-transparent"
+                className="w-full sm:w-64 px-3 py-2 bg-[#101629] border border-[#2a3352] rounded-lg text-sm text-[#F5F7FF] focus:outline-none focus:ring-2 focus:ring-[#EF4444] focus:border-transparent"
               >
                 <option value="">Auto-detect flux column</option>
                 {meta.columns.map((col, i) => (
@@ -321,7 +321,7 @@ export function AnalysisPage() {
             <Button
               size="lg"
               onClick={handleAnalyze}
-              className="shadow-lg shadow-purple-600/25"
+              className="shadow-lg shadow-red-600/25"
             >
               <FlaskConical size={18} />
               Run Multiclass Celestial Classifier
@@ -350,7 +350,7 @@ export function AnalysisPage() {
         >
           <div className="flex items-center justify-between">
             <h2 className="text-lg font-bold text-[#F5F7FF] flex items-center gap-2">
-              <Sparkles size={18} className="text-[#8B83FF]" />
+              <Sparkles size={18} className="text-[#EF4444]" />
               Inference & Astrophysical Diagnostics
             </h2>
             <Button variant="secondary" size="sm" onClick={handleReset}>

@@ -47,14 +47,14 @@ export function HomePage() {
   const activeProfile = CELESTIAL_PROFILES.find((p) => p.id === activeTab) || CELESTIAL_PROFILES[2];
 
   return (
-    <div className="min-h-screen bg-[#050714] text-[#F5F7FF] selection:bg-[#8B83FF]/30 selection:text-white">
+    <div className="min-h-screen bg-[#050714] text-[#F5F7FF] selection:bg-[#EF4444]/30 selection:text-white">
       <Navbar />
 
       {/* ── Hero Section ──────────────────────────────────────────────── */}
       <section className="relative pt-24 pb-16 sm:pt-32 sm:pb-24 overflow-hidden">
         {/* Background cosmic atmospheric glow */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[900px] h-[900px] bg-purple-700/[0.07] rounded-full blur-[140px]" />
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[900px] h-[900px] bg-red-700/[0.07] rounded-full blur-[140px]" />
           <div className="absolute top-1/3 right-1/4 w-[500px] h-[500px] bg-cyan-500/[0.05] rounded-full blur-[120px]" />
           <div className="absolute bottom-10 left-10 w-[400px] h-[400px] bg-amber-500/[0.04] rounded-full blur-[100px]" />
 
@@ -84,9 +84,9 @@ export function HomePage() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
               >
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/25 mb-6">
-                  <Atom size={14} className="text-purple-400 animate-spin-slow" />
-                  <span className="text-xs font-semibold text-purple-300 tracking-wide uppercase">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-500/25 mb-6">
+                  <Atom size={14} className="text-red-400 animate-spin-slow" />
+                  <span className="text-xs font-semibold text-red-300 tracking-wide uppercase">
                     Multiclass Celestial AI · Deep Space Observatory
                   </span>
                 </div>
@@ -107,7 +107,7 @@ export function HomePage() {
                   Exoplanets
                 </span>
                 ,<br />
-                <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-red-400 via-pink-400 to-indigo-400 bg-clip-text text-transparent">
                   Black Holes
                 </span>{' '}
                 &{' '}
@@ -136,7 +136,7 @@ export function HomePage() {
                 transition={{ duration: 0.6, delay: 0.3 }}
               >
                 <Link to="/dashboard/analysis">
-                  <Button size="lg" className="w-full sm:w-auto shadow-lg shadow-purple-600/25">
+                  <Button size="lg" className="w-full sm:w-auto shadow-lg shadow-red-600/25">
                     Launch Celestial Classifier
                     <ArrowRight size={18} />
                   </Button>
@@ -162,7 +162,7 @@ export function HomePage() {
                 <span className="px-2.5 py-1 rounded-md text-xs font-medium bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">
                   🪐 Exoplanet (Class 1)
                 </span>
-                <span className="px-2.5 py-1 rounded-md text-xs font-medium bg-purple-500/15 text-purple-300 border border-purple-500/30">
+                <span className="px-2.5 py-1 rounded-md text-xs font-medium bg-red-500/15 text-red-300 border border-red-500/30">
                   🕳️ Black Hole (Class 2)
                 </span>
                 <span className="px-2.5 py-1 rounded-md text-xs font-medium bg-orange-500/10 text-orange-300 border border-orange-500/20">
@@ -211,7 +211,7 @@ export function HomePage() {
                 <div className="grid grid-cols-4 gap-1.5 mt-2.5">
                   {(
                     [
-                      { id: 'BLACK_HOLE', label: 'Black Hole', icon: CircleDot, color: 'text-purple-400' },
+                      { id: 'BLACK_HOLE', label: 'Black Hole', icon: CircleDot, color: 'text-red-400' },
                       { id: 'EXOPLANET', label: 'Exoplanet', icon: Orbit, color: 'text-cyan-400' },
                       { id: 'STAR', label: 'Star', icon: Flame, color: 'text-amber-400' },
                       { id: 'ASTEROID', label: 'Asteroid', icon: Compass, color: 'text-orange-400' },
@@ -225,7 +225,7 @@ export function HomePage() {
                         onClick={() => setActiveTab(t.id)}
                         className={`py-2 px-1 text-center rounded-xl text-xs font-medium transition-all flex flex-col items-center gap-1 ${
                           isSelected
-                            ? 'bg-[#1b2342] text-white border border-[#8B83FF]/50 shadow-md'
+                            ? 'bg-[#1b2342] text-white border border-[#EF4444]/50 shadow-md'
                             : 'bg-[#0f1426] text-[#9AA6C2] hover:bg-[#151c36] hover:text-[#F5F7FF] border border-[#1e2a45]/50'
                         }`}
                       >
@@ -254,7 +254,7 @@ export function HomePage() {
             <Card className="p-4 sm:p-6 overflow-hidden border border-[#232d52]">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
                 <div className="flex items-center gap-2.5">
-                  <div className="p-1.5 rounded-lg bg-purple-500/15 text-purple-400">
+                  <div className="p-1.5 rounded-lg bg-red-500/15 text-red-400">
                     <Telescope size={18} />
                   </div>
                   <div>
@@ -348,7 +348,7 @@ export function HomePage() {
                   transition={{ duration: 0.4, delay: i * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <Card className="p-6 h-full flex flex-col justify-between border border-[#1e2a45] hover:border-[#8B83FF]/40 transition-all group" hover>
+                  <Card className="p-6 h-full flex flex-col justify-between border border-[#1e2a45] hover:border-[#EF4444]/40 transition-all group" hover>
                     <div>
                       <div className="flex items-center justify-between mb-4">
                         <div
@@ -365,7 +365,7 @@ export function HomePage() {
                       <h3 className="text-xl font-bold text-[#F5F7FF] mb-1">
                         {profile.name}
                       </h3>
-                      <p className="text-xs font-medium text-[#8B83FF] mb-3">
+                      <p className="text-xs font-medium text-[#EF4444] mb-3">
                         {profile.tagline}
                       </p>
 
@@ -384,7 +384,7 @@ export function HomePage() {
                     </div>
 
                     <Link to="/dashboard/analysis">
-                      <Button variant="ghost" size="sm" className="w-full text-xs justify-between group-hover:text-[#8B83FF]">
+                      <Button variant="ghost" size="sm" className="w-full text-xs justify-between group-hover:text-[#EF4444]">
                         <span>Test {profile.name} Model</span>
                         <ChevronRight size={14} />
                       </Button>
@@ -424,7 +424,7 @@ export function HomePage() {
                 value: `${DATASET_STATS.blackHoleCount} / ${DATASET_STATS.exoplanetCount}`,
                 label: 'Black Holes & Planets',
                 sub: 'Cataloged targets',
-                color: 'text-purple-400',
+                color: 'text-red-400',
               },
               {
                 value: '98.4%',
@@ -437,7 +437,7 @@ export function HomePage() {
                 <p className={`text-2xl sm:text-3xl font-extrabold mb-1 ${stat.color}`}>
                   {stat.value}
                 </p>
-                <p className="text-sm font-semibold text-[#8B83FF]">{stat.label}</p>
+                <p className="text-sm font-semibold text-[#EF4444]">{stat.label}</p>
                 <p className="text-xs text-[#9AA6C2] mt-0.5">{stat.sub}</p>
               </Card>
             ))}
@@ -508,9 +508,9 @@ export function HomePage() {
             viewport={{ once: true }}
           >
             <Card className="p-8 sm:p-14 text-center relative overflow-hidden border border-[#2a3352]">
-              <div className="absolute inset-0 bg-gradient-to-br from-purple-600/10 via-transparent to-cyan-500/10 pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-br from-red-600/10 via-transparent to-cyan-500/10 pointer-events-none" />
               <div className="relative">
-                <div className="p-4 rounded-2xl bg-purple-500/15 text-purple-400 w-fit mx-auto mb-6 border border-purple-500/30">
+                <div className="p-4 rounded-2xl bg-red-500/15 text-red-400 w-fit mx-auto mb-6 border border-red-500/30">
                   <Database size={32} />
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold mb-3">
@@ -522,7 +522,7 @@ export function HomePage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   <Link to="/dashboard/analysis">
-                    <Button size="lg" className="w-full sm:w-auto shadow-lg shadow-purple-600/25">
+                    <Button size="lg" className="w-full sm:w-auto shadow-lg shadow-red-600/25">
                       Start Multiclass Analysis
                       <ArrowRight size={18} />
                     </Button>

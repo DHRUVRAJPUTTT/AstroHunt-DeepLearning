@@ -45,7 +45,7 @@ export function DashboardPage() {
       >
         <div>
           <h1 className="text-2xl font-bold text-[#F5F7FF] flex items-center gap-2">
-            <Rocket size={24} className="text-[#8B83FF]" />
+            <Rocket size={24} className="text-[#EF4444]" />
             Deep Space Mission Control
           </h1>
           <p className="text-sm text-[#9AA6C2] mt-1">
@@ -78,7 +78,7 @@ export function DashboardPage() {
           label="Black Holes (Class 2)"
           value={DATASET_STATS.blackHoleCount.toLocaleString()}
           subtitle="Microlens & accretion flares"
-          icon={<CircleDot size={20} className="text-purple-400" />}
+          icon={<CircleDot size={20} className="text-red-400" />}
         />
         <StatCard
           label="Asteroids (Class 3)"
@@ -112,7 +112,7 @@ export function DashboardPage() {
               <div className="flex items-center gap-1 bg-[#101629] p-1 rounded-lg border border-[#1e2a45]">
                 {(
                   [
-                    { id: 'BLACK_HOLE', label: 'Black Hole', color: 'text-purple-400' },
+                    { id: 'BLACK_HOLE', label: 'Black Hole', color: 'text-red-400' },
                     { id: 'EXOPLANET', label: 'Exoplanet', color: 'text-cyan-400' },
                     { id: 'STAR', label: 'Star', color: 'text-amber-400' },
                     { id: 'ASTEROID', label: 'Asteroid', color: 'text-orange-400' },
@@ -191,7 +191,7 @@ export function DashboardPage() {
 
                 const dotColor =
                   entry.celestialType === 'BLACK_HOLE'
-                    ? 'bg-purple-400'
+                    ? 'bg-red-400'
                     : entry.celestialType === 'EXOPLANET'
                     ? 'bg-cyan-400'
                     : entry.celestialType === 'STAR'
@@ -240,8 +240,8 @@ export function DashboardPage() {
               Astro-ML Engine Configuration
             </h3>
             <div className="space-y-4">
-              <div className="p-3.5 rounded-xl bg-purple-500/10 border border-purple-500/25">
-                <p className="text-xs font-semibold uppercase text-purple-300 tracking-wider mb-1">
+              <div className="p-3.5 rounded-xl bg-red-500/10 border border-red-500/25">
+                <p className="text-xs font-semibold uppercase text-red-300 tracking-wider mb-1">
                   Classifier Architecture
                 </p>
                 <p className="text-sm font-medium text-[#F5F7FF]">

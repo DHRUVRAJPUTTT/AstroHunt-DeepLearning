@@ -90,8 +90,8 @@ export function ConfusionMatrix({
             colorscale: [
               [0, '#090D1E'],
               [0.2, '#1E1B4B'],
-              [0.5, '#4C1D95'],
-              [0.75, '#7C3AED'],
+              [0.5, '#7F1D1D'],
+              [0.75, '#B91C1C'],
               [1, '#06B6D4'],
             ],
             showscale: true,

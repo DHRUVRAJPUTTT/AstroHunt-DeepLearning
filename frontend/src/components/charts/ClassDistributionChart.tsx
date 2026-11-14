@@ -34,8 +34,8 @@ export function ClassDistributionChart({
     : [starCount, exoplanetCount, blackHoleCount, asteroidCount];
 
   const colors = isBinary
-    ? ['#63E4E8', '#8B83FF']
-    : ['#F59E0B', '#06B6D4', '#A855F7', '#F97316'];
+    ? ['#63E4E8', '#EF4444']
+    : ['#F59E0B', '#06B6D4', '#F87171', '#F97316'];
 
   return (
     <div className={`w-full ${className}`}>

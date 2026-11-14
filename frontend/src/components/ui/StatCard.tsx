@@ -32,7 +32,7 @@ export function StatCard({
           )}
         </div>
         {icon && (
-          <div className="p-2.5 bg-[#8B83FF]/10 rounded-lg text-[#8B83FF]">
+          <div className="p-2.5 bg-[#EF4444]/10 rounded-lg text-[#EF4444]">
             {icon}
           </div>
         )}

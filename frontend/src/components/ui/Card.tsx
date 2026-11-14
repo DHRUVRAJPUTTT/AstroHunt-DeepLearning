@@ -15,7 +15,7 @@ export function Card({
 }: CardProps) {
   const glowStyles: Record<string, string> = {
     none: '',
-    purple: 'hover:shadow-[#8B83FF]/10 hover:border-[#8B83FF]/30',
+    purple: 'hover:shadow-[#EF4444]/10 hover:border-[#EF4444]/30',
     cyan: 'hover:shadow-[#63E4E8]/10 hover:border-[#63E4E8]/30',
   };
 

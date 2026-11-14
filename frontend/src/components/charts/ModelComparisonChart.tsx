@@ -15,7 +15,7 @@ export function ModelComparisonChart({
   const names = models.map((m) => m.modelName);
 
   const metrics: { key: keyof ModelMetrics | string; label: string; color: string }[] = [
-    { key: 'macroPrecision', label: 'Macro Precision', color: '#8B83FF' },
+    { key: 'macroPrecision', label: 'Macro Precision', color: '#EF4444' },
     { key: 'macroRecall', label: 'Macro Recall', color: '#63E4E8' },
     { key: 'macroF1', label: 'Macro F1', color: '#E879F9' },
     { key: 'accuracy', label: 'Overall Accuracy', color: '#F59E0B' },

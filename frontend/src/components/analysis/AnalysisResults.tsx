@@ -48,10 +48,10 @@ const CELESTIAL_THEMES: Record<CelestialClass, CelestialTheme> = {
     icon: CircleDot,
     label: 'Black Hole Singularity / Microlens',
     badgeVariant: 'purple',
-    borderColor: 'border-purple-500/40',
-    bgGlow: 'bg-gradient-to-r from-purple-600/20 via-pink-600/10 to-indigo-950/20',
-    textColor: 'text-purple-400',
-    barColor: '#A855F7',
+    borderColor: 'border-red-500/40',
+    bgGlow: 'bg-gradient-to-r from-red-600/20 via-pink-600/10 to-indigo-950/20',
+    textColor: 'text-red-400',
+    barColor: '#F87171',
   },
   ASTEROID: {
     icon: Compass,
@@ -138,7 +138,7 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
       <Card className="p-5">
         <div className="flex items-center justify-between mb-3">
           <h4 className="text-xs font-semibold text-[#F5F7FF] uppercase tracking-wider flex items-center gap-2">
-            <Radio size={14} className="text-[#8B83FF]" />
+            <Radio size={14} className="text-[#EF4444]" />
             Multiclass Probability Vector
           </h4>
           <span className="text-xs text-[#9AA6C2]">Softmax Distribution</span>
@@ -158,7 +158,7 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
           />
           <div
             title={`Black Hole: ${(probs.blackHole * 100).toFixed(1)}%`}
-            style={{ width: `${probs.blackHole * 100}%`, backgroundColor: '#A855F7' }}
+            style={{ width: `${probs.blackHole * 100}%`, backgroundColor: '#F87171' }}
             className="transition-all duration-700 hover:brightness-125"
           />
           <div
@@ -173,14 +173,14 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
           {[
             { name: 'Star', prob: probs.star, color: '#F59E0B', text: 'text-amber-400' },
             { name: 'Exoplanet', prob: probs.exoplanet, color: '#06B6D4', text: 'text-cyan-400' },
-            { name: 'Black Hole', prob: probs.blackHole, color: '#A855F7', text: 'text-purple-400' },
+            { name: 'Black Hole', prob: probs.blackHole, color: '#F87171', text: 'text-red-400' },
             { name: 'Asteroid', prob: probs.asteroid, color: '#F97316', text: 'text-orange-400' },
           ].map((item) => (
             <div
               key={item.name}
               className={`p-3 rounded-lg border transition-all ${
                 result.label.toLowerCase() === item.name.toLowerCase()
-                  ? 'bg-[#151f38] border-[#8B83FF]/50 shadow-md'
+                  ? 'bg-[#151f38] border-[#EF4444]/50 shadow-md'
                   : 'bg-[#101629]/60 border-[#1e2a45]'
               }`}
             >
@@ -228,7 +228,7 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
             {result.signalCharacteristics.lensingMagnification !== undefined && (
               <div className="p-3 rounded-lg bg-[#101629] border border-[#1e2a45]">
                 <p className="text-xs text-[#9AA6C2]">Microlensing Peak (A_max)</p>
-                <p className="text-base font-semibold text-purple-400 mt-0.5">
+                <p className="text-base font-semibold text-red-400 mt-0.5">
                   {result.signalCharacteristics.lensingMagnification.toFixed(2)}×
                 </p>
                 <p className="text-[10px] text-[#9AA6C2] mt-0.5">Gravitational magnification</p>
@@ -287,7 +287,7 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
 
       {/* Verification Notice */}
       <div className="flex items-start gap-3 px-4 py-3 rounded-lg bg-[#101629] border border-[#1e2a45]">
-        <Info size={16} className="text-[#8B83FF] mt-0.5 shrink-0" />
+        <Info size={16} className="text-[#EF4444] mt-0.5 shrink-0" />
         <p className="text-xs text-[#9AA6C2] leading-relaxed">
           <strong>Astronomical Validation Note:</strong> This model provides automated
           first-order candidate triage for large-scale cosmological surveys. Real-world

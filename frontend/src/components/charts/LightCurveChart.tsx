@@ -34,7 +34,7 @@ export function LightCurveChart({
             type: 'scatter',
             mode: 'lines',
             line: {
-              color: '#8B83FF',
+              color: '#EF4444',
               width: 1.5,
               shape: 'spline',
             },
@@ -73,7 +73,7 @@ export function LightCurveChart({
           modebar: {
             bgcolor: 'transparent',
             color: '#9AA6C2',
-            activecolor: '#8B83FF',
+            activecolor: '#EF4444',
           },
         }}
         config={{

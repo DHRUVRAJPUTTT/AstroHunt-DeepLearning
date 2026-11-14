@@ -21,11 +21,11 @@ export function Button({
 
   const variants: Record<string, string> = {
     primary:
-      'bg-[#8B83FF] hover:bg-[#7B72EF] text-white focus:ring-[#8B83FF] shadow-lg shadow-[#8B83FF]/20 hover:shadow-[#8B83FF]/30',
+      'bg-[#EF4444] hover:bg-[#DC2626] text-white focus:ring-[#EF4444] shadow-lg shadow-[#EF4444]/20 hover:shadow-[#EF4444]/30',
     secondary:
       'bg-[#121A2E] hover:bg-[#1a2340] text-[#F5F7FF] border border-[#2a3352] focus:ring-[#63E4E8] hover:border-[#63E4E8]/40',
     ghost:
-      'bg-transparent hover:bg-[#121A2E] text-[#9AA6C2] hover:text-[#F5F7FF] focus:ring-[#8B83FF]',
+      'bg-transparent hover:bg-[#121A2E] text-[#9AA6C2] hover:text-[#F5F7FF] focus:ring-[#EF4444]',
     danger:
       'bg-red-600/20 hover:bg-red-600/30 text-red-400 border border-red-500/30 focus:ring-red-500',
   };

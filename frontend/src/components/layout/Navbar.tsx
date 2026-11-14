@@ -29,13 +29,13 @@ export function Navbar() {
             className="flex items-center gap-2.5 group"
             aria-label="AstroHunt Home"
           >
-            <div className="p-1.5 rounded-xl bg-purple-500/15 group-hover:bg-purple-500/25 transition-colors border border-purple-500/30">
-              <Atom size={22} className="text-purple-400 group-hover:rotate-45 transition-transform duration-500" />
+            <div className="p-1.5 rounded-xl bg-red-500/15 group-hover:bg-red-500/25 transition-colors border border-red-500/30">
+              <Atom size={22} className="text-red-400 group-hover:rotate-45 transition-transform duration-500" />
             </div>
             <div className="flex flex-col">
               <span className="text-lg font-extrabold text-[#F5F7FF] tracking-tight leading-none">
-                Astro<span className="text-purple-400">Hunt</span>{' '}
-                <span className="text-[10px] font-mono font-medium px-1.5 py-0.5 rounded bg-purple-500/15 text-purple-300 ml-1 border border-purple-500/25">
+                Astro<span className="text-red-400">Hunt</span>{' '}
+                <span className="text-[10px] font-mono font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-300 ml-1 border border-red-500/25">
                   DEEP SPACE AI
                 </span>
               </span>
@@ -55,7 +55,7 @@ export function Navbar() {
                   px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors
                   ${
                     location.pathname === link.path
-                      ? 'text-purple-300 bg-purple-500/15 border border-purple-500/30'
+                      ? 'text-red-300 bg-red-500/15 border border-red-500/30'
                       : 'text-[#9AA6C2] hover:text-[#F5F7FF] hover:bg-[#121A2E]'
                   }
                 `}
@@ -68,7 +68,7 @@ export function Navbar() {
           {/* CTA */}
           <div className="hidden md:flex items-center gap-3">
             <Link to="/dashboard/analysis">
-              <Button size="sm" className="shadow-md shadow-purple-600/25">
+              <Button size="sm" className="shadow-md shadow-red-600/25">
                 <Sparkles size={14} />
                 Classify Target
               </Button>
@@ -99,7 +99,7 @@ export function Navbar() {
                   block px-3 py-2.5 rounded-lg text-sm font-medium transition-colors
                   ${
                     location.pathname === link.path
-                      ? 'text-purple-300 bg-purple-500/15'
+                      ? 'text-red-300 bg-red-500/15'
                       : 'text-[#9AA6C2] hover:text-[#F5F7FF] hover:bg-[#121A2E]'
                   }
                 `}

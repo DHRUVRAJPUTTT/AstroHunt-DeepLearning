@@ -50,7 +50,7 @@ export function HistoryPage() {
       >
         <div>
           <h1 className="text-2xl font-bold text-[#F5F7FF] flex items-center gap-2">
-            <History size={24} className="text-[#8B83FF]" />
+            <History size={24} className="text-[#EF4444]" />
             Deep Space Analysis History
           </h1>
           <p className="text-sm text-[#9AA6C2] mt-1">
@@ -77,7 +77,7 @@ export function HistoryPage() {
             placeholder="Search targets, filenames, or classifications..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="w-full pl-10 pr-4 py-2 bg-[#121A2E] border border-[#2a3352] rounded-lg text-sm text-[#F5F7FF] focus:outline-none focus:ring-2 focus:ring-[#8B83FF] focus:border-transparent transition-all"
+            className="w-full pl-10 pr-4 py-2 bg-[#121A2E] border border-[#2a3352] rounded-lg text-sm text-[#F5F7FF] focus:outline-none focus:ring-2 focus:ring-[#EF4444] focus:border-transparent transition-all"
           />
         </div>
         <div className="flex items-center gap-2 w-full sm:w-auto">
@@ -85,7 +85,7 @@ export function HistoryPage() {
           <select
             value={filter}
             onChange={(e) => setFilter(e.target.value as any)}
-            className="flex-1 sm:w-56 px-3 py-2 bg-[#121A2E] border border-[#2a3352] rounded-lg text-sm text-[#F5F7FF] focus:outline-none focus:ring-2 focus:ring-[#8B83FF] focus:border-transparent"
+            className="flex-1 sm:w-56 px-3 py-2 bg-[#121A2E] border border-[#2a3352] rounded-lg text-sm text-[#F5F7FF] focus:outline-none focus:ring-2 focus:ring-[#EF4444] focus:border-transparent"
           >
             <option value="all">All Celestial Classes</option>
             <option value="BLACK_HOLE">🕳️ Black Holes</option>
@@ -141,7 +141,7 @@ export function HistoryPage() {
 
                       const barColor =
                         item.celestialType === 'BLACK_HOLE'
-                          ? 'bg-purple-500'
+                          ? 'bg-red-500'
                           : item.celestialType === 'EXOPLANET'
                           ? 'bg-cyan-500'
                           : item.celestialType === 'STAR'

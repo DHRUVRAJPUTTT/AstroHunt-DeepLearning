@@ -134,7 +134,7 @@ export function CosmicBlackHoleCanvas({
         ctx.ellipse(centerX, centerY, 110, 35, -0.2, 0, Math.PI * 2);
         ctx.strokeStyle = 'rgba(236, 72, 153, 0.4)';
         ctx.lineWidth = 14;
-        ctx.shadowColor = '#A855F7';
+        ctx.shadowColor = '#F87171';
         ctx.shadowBlur = 30;
         ctx.stroke();
         ctx.restore();

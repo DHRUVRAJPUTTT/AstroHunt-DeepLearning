@@ -51,12 +51,12 @@ export function CSVUploader({
           relative border-2 border-dashed rounded-xl p-8 text-center cursor-pointer
           transition-all duration-300 group
           ${isDragActive
-            ? 'border-[#8B83FF] bg-[#8B83FF]/10'
+            ? 'border-[#EF4444] bg-[#EF4444]/10'
             : isInvalid
             ? 'border-red-500/40 bg-red-500/5 hover:border-red-500/60'
             : isValid
             ? 'border-emerald-500/40 bg-emerald-500/5 hover:border-emerald-500/60'
-            : 'border-[#2a3352] bg-[#121A2E]/50 hover:border-[#8B83FF]/50 hover:bg-[#121A2E]'}
+            : 'border-[#2a3352] bg-[#121A2E]/50 hover:border-[#EF4444]/50 hover:bg-[#121A2E]'}
         `}
       >
         <input {...getInputProps()} id="csv-upload-input" aria-label="Upload CSV file" />
@@ -65,12 +65,12 @@ export function CSVUploader({
             className={`
               p-3 rounded-full transition-colors duration-300
               ${isDragActive
-                ? 'bg-[#8B83FF]/20 text-[#8B83FF]'
+                ? 'bg-[#EF4444]/20 text-[#EF4444]'
                 : isValid
                 ? 'bg-emerald-500/15 text-emerald-400'
                 : isInvalid
                 ? 'bg-red-500/15 text-red-400'
-                : 'bg-[#1e2a45] text-[#9AA6C2] group-hover:text-[#8B83FF]'}
+                : 'bg-[#1e2a45] text-[#9AA6C2] group-hover:text-[#EF4444]'}
             `}
           >
             {isValid ? (

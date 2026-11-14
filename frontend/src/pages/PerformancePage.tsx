@@ -47,7 +47,7 @@ export function PerformancePage() {
       >
         <div>
           <h1 className="text-2xl font-bold text-[#F5F7FF] flex items-center gap-2">
-            <BarChart3 size={24} className="text-[#8B83FF]" />
+            <BarChart3 size={24} className="text-[#EF4444]" />
             Multiclass Model Performance Benchmarks
           </h1>
           <p className="text-sm text-[#9AA6C2] mt-1">
@@ -78,7 +78,7 @@ export function PerformancePage() {
                   px-4 py-2.5 rounded-xl text-sm font-medium transition-all whitespace-nowrap flex items-center gap-2
                   ${
                     selectedModel === m.modelName
-                      ? 'bg-[#8B83FF] text-white shadow-lg shadow-[#8B83FF]/25 border border-[#8B83FF]'
+                      ? 'bg-[#EF4444] text-white shadow-lg shadow-[#EF4444]/25 border border-[#EF4444]'
                       : 'bg-[#121A2E] text-[#9AA6C2] hover:text-[#F5F7FF] hover:bg-[#1a2340] border border-[#2a3352]'
                   }
                 `}
@@ -133,7 +133,7 @@ export function PerformancePage() {
                   <Card className="p-5 border border-[#1e2a45]">
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="text-sm font-semibold text-[#F5F7FF] flex items-center gap-2">
-                        <Sparkles size={16} className="text-[#8B83FF]" />
+                        <Sparkles size={16} className="text-[#EF4444]" />
                         Per-Class Performance Diagnostics
                       </h3>
                       <span className="text-xs text-[#9AA6C2]">4 Target Celestial Classes</span>
@@ -159,8 +159,8 @@ export function PerformancePage() {
                           name: 'Black Hole (Class 2)',
                           data: currentModel.perClass.blackHole,
                           icon: CircleDot,
-                          color: 'text-purple-400',
-                          border: 'border-purple-500/30',
+                          color: 'text-red-400',
+                          border: 'border-red-500/30',
                         },
                         {
                           name: 'Asteroid (Class 3)',
@@ -198,7 +198,7 @@ export function PerformancePage() {
                               </div>
                               <div className="flex justify-between">
                                 <span className="text-[#9AA6C2]">F1-Score</span>
-                                <span className="font-mono font-semibold text-[#8B83FF]">
+                                <span className="font-mono font-semibold text-[#EF4444]">
                                   {(item.data.f1Score * 100).toFixed(1)}%
                                 </span>
                               </div>

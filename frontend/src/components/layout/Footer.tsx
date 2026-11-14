@@ -9,12 +9,12 @@ export function Footer() {
           {/* Brand */}
           <div className="md:col-span-2 space-y-4">
             <Link to="/" className="flex items-center gap-2.5">
-              <div className="p-1.5 rounded-xl bg-purple-500/15 border border-purple-500/30">
-                <Atom size={20} className="text-purple-400" />
+              <div className="p-1.5 rounded-xl bg-red-500/15 border border-red-500/30">
+                <Atom size={20} className="text-red-400" />
               </div>
               <span className="text-lg font-extrabold text-[#F5F7FF] tracking-tight">
-                Astro<span className="text-purple-400">Hunt</span>{' '}
-                <span className="text-[10px] font-mono text-purple-300 px-1.5 py-0.5 rounded bg-purple-500/15 border border-purple-500/25 ml-1">
+                Astro<span className="text-red-400">Hunt</span>{' '}
+                <span className="text-[10px] font-mono text-red-300 px-1.5 py-0.5 rounded bg-red-500/15 border border-red-500/25 ml-1">
                   DEEP SPACE AI
                 </span>
               </span>
@@ -43,7 +43,7 @@ export function Footer() {
                 <li key={link.path}>
                   <Link
                     to={link.path}
-                    className="text-sm text-[#9AA6C2] hover:text-purple-400 transition-colors"
+                    className="text-sm text-[#9AA6C2] hover:text-red-400 transition-colors"
                   >
                     {link.label}
                   </Link>

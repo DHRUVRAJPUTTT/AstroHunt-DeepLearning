@@ -19,7 +19,7 @@ export function LoadingState({
     <div className="flex flex-col items-center justify-center gap-3 py-12">
       <Loader2
         size={sizes[size].icon}
-        className="animate-spin text-[#8B83FF]"
+        className="animate-spin text-[#EF4444]"
       />
       <p className={`${sizes[size].text} text-[#9AA6C2]`}>{message}</p>
     </div>

@@ -22,12 +22,12 @@ export function ResearchPage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
       >
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-xs font-semibold uppercase mb-3">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/20 text-red-300 text-xs font-semibold uppercase mb-3">
           <Sparkles size={14} />
           Astrophysical Machine Learning
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#F5F7FF] flex items-center gap-3 mb-3">
-          <BookOpen className="text-[#8B83FF]" />
+          <BookOpen className="text-[#EF4444]" />
           Research & Theoretical Methodology
         </h1>
         <p className="text-[#9AA6C2] text-base sm:text-lg leading-relaxed">
@@ -82,9 +82,9 @@ export function ResearchPage() {
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-[#101629] border border-purple-500/30">
+            <div className="p-4 rounded-xl bg-[#101629] border border-red-500/30">
               <div className="flex items-center gap-2 mb-2">
-                <CircleDot size={18} className="text-purple-400" />
+                <CircleDot size={18} className="text-red-400" />
                 <h3 className="font-bold text-[#F5F7FF] text-sm">3. Black Hole Systems & Microlensing</h3>
               </div>
               <p className="text-xs text-[#9AA6C2] leading-relaxed">
@@ -116,11 +116,11 @@ export function ResearchPage() {
         <h2 className="text-xl font-bold text-[#F5F7FF] mb-6">
           Machine Learning Pipeline Architecture
         </h2>
-        <div className="space-y-4 relative before:absolute before:inset-0 before:ml-[28px] sm:before:ml-[50%] before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-[#8B83FF] via-[#63E4E8] before:to-purple-500">
+        <div className="space-y-4 relative before:absolute before:inset-0 before:ml-[28px] sm:before:ml-[50%] before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-[#EF4444] via-[#63E4E8] before:to-red-500">
           
           {/* Step 1 */}
           <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-            <div className="flex items-center justify-center w-14 h-14 rounded-full border-4 border-[#080B18] bg-[#121A2E] text-[#8B83FF] shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+            <div className="flex items-center justify-center w-14 h-14 rounded-full border-4 border-[#080B18] bg-[#121A2E] text-[#EF4444] shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
               <Download size={22} />
             </div>
             <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-xl border border-[#1e2a45] bg-[#121A2E]/90 backdrop-blur-sm">
@@ -148,7 +148,7 @@ export function ResearchPage() {
 
           {/* Step 3 */}
           <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-            <div className="flex items-center justify-center w-14 h-14 rounded-full border-4 border-[#080B18] bg-[#121A2E] text-purple-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+            <div className="flex items-center justify-center w-14 h-14 rounded-full border-4 border-[#080B18] bg-[#121A2E] text-red-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
               <Brain size={22} />
             </div>
             <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-xl border border-[#1e2a45] bg-[#121A2E]/90 backdrop-blur-sm">

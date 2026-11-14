@@ -19,8 +19,8 @@ export function Badge({
     warning: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
     danger: 'bg-red-500/15 text-red-400 border-red-500/30',
     info: 'bg-[#63E4E8]/15 text-[#63E4E8] border-[#63E4E8]/30',
-    demo: 'bg-[#8B83FF]/15 text-[#8B83FF] border-[#8B83FF]/30',
-    purple: 'bg-purple-600/20 text-purple-300 border-purple-500/40',
+    demo: 'bg-[#EF4444]/15 text-[#EF4444] border-[#EF4444]/30',
+    purple: 'bg-red-600/20 text-red-300 border-red-500/40',
   };
 
   const sizes: Record<string, string> = {
