@@ -1,0 +1,169 @@
+{
+ "classes": [
+  "Other",
+  "Planet",
+  "Lensing",
+  "Asteroid"
+ ],
+ "n_curves": 21007,
+ "curves_per_class": {
+  "Other": 11151,
+  "Planet": 42,
+  "Lensing": 4028,
+  "Asteroid": 5786
+ },
+ "split_sizes": {
+  "train": 15105,
+  "val": 3061,
+  "test": 2841
+ },
+ "test_planets": 5,
+ "settings": {
+  "knn_k": 15,
+  "rf_trees": 300,
+  "rf_depth": 20,
+  "filters": 32,
+  "kernel": 3
+ },
+ "results": {
+  "0. Baseline (always guess)": {
+   "Accuracy": 0.49278423090461104,
+   "Macro F1": 0.16505541145956143,
+   "Recall Other": 1.0,
+   "Recall Planet": 0.0,
+   "Recall Lensing": 0.0,
+   "Recall Asteroid": 0.0
+  },
+  "1. Logistic Regression": {
+   "Accuracy": 0.8472368884195706,
+   "Macro F1": 0.6750212711035035,
+   "Recall Other": 0.7714285714285715,
+   "Recall Planet": 0.8,
+   "Recall Lensing": 0.9468599033816425,
+   "Recall Asteroid": 0.901840490797546
+  },
+  "2. k-Nearest Neighbours": {
+   "Accuracy": 0.9412178810278071,
+   "Macro F1": 0.7228490453835917,
+   "Recall Other": 0.9542857142857143,
+   "Recall Planet": 0.2,
+   "Recall Lensing": 0.9371980676328503,
+   "Recall Asteroid": 0.9263803680981595
+  },
+  "3. Random Forest": {
+   "Accuracy": 0.9626891939457938,
+   "Macro F1": 0.7194593736308124,
+   "Recall Other": 0.9864285714285714,
+   "Recall Planet": 0.0,
+   "Recall Lensing": 0.9323671497584541,
+   "Recall Asteroid": 0.950920245398773
+  },
+  "4. Gradient Boosting": {
+   "Accuracy": 0.963745160154875,
+   "Macro F1": 0.7194774556090728,
+   "Recall Other": 0.9821428571428571,
+   "Recall Planet": 0.0,
+   "Recall Lensing": 0.9484702093397746,
+   "Recall Asteroid": 0.9496932515337423
+  },
+  "5. Neural Network (MLP)": {
+   "Accuracy": 0.8627243928194298,
+   "Macro F1": 0.6938147124196982,
+   "Recall Other": 0.8242857142857143,
+   "Recall Planet": 0.4,
+   "Recall Lensing": 0.8888888888888888,
+   "Recall Asteroid": 0.9116564417177914
+  },
+  "6. 1D CNN": {
+   "Accuracy": 0.9757127771911299,
+   "Macro F1": 0.8111846658978992,
+   "Recall Other": 0.9764285714285714,
+   "Recall Planet": 0.6,
+   "Recall Lensing": 0.9806763285024155,
+   "Recall Asteroid": 0.9730061349693252
+  },
+  "7. CNN-LSTM": {
+   "Accuracy": 0.9721928898275255,
+   "Macro F1": 0.807708543571825,
+   "Recall Other": 0.98,
+   "Recall Planet": 0.6,
+   "Recall Lensing": 0.9855072463768116,
+   "Recall Asteroid": 0.950920245398773
+  }
+ },
+ "cnn_seeds_macro_f1": {
+  "mean": 0.798,
+  "std": 0.015
+ },
+ "mcnemar": [
+  {
+   "CNN vs": "0. Baseline (always guess)",
+   "only CNN right": 1405,
+   "only other right": 33,
+   "p-value": 0.0,
+   "significant (p < 0.05)?": "YES"
+  },
+  {
+   "CNN vs": "1. Logistic Regression",
+   "only CNN right": 389,
+   "only other right": 24,
+   "p-value": 4.981285789825735e-86,
+   "significant (p < 0.05)?": "YES"
+  },
+  {
+   "CNN vs": "2. k-Nearest Neighbours",
+   "only CNN right": 134,
+   "only other right": 36,
+   "p-value": 1.7760463940027238e-14,
+   "significant (p < 0.05)?": "YES"
+  },
+  {
+   "CNN vs": "3. Random Forest",
+   "only CNN right": 75,
+   "only other right": 38,
+   "p-value": 0.0006407681883480873,
+   "significant (p < 0.05)?": "YES"
+  },
+  {
+   "CNN vs": "4. Gradient Boosting",
+   "only CNN right": 70,
+   "only other right": 36,
+   "p-value": 0.0012402397143976502,
+   "significant (p < 0.05)?": "YES"
+  },
+  {
+   "CNN vs": "5. Neural Network (MLP)",
+   "only CNN right": 351,
+   "only other right": 30,
+   "p-value": 1.38700384253601e-70,
+   "significant (p < 0.05)?": "YES"
+  },
+  {
+   "CNN vs": "7. CNN-LSTM",
+   "only CNN right": 47,
+   "only other right": 37,
+   "p-value": 0.3261341711919829,
+   "significant (p < 0.05)?": "no"
+  }
+ ],
+ "shortcut_ogle": {
+  "telescope": "OGLE",
+  "looking for": "Lensing",
+  "found": 609,
+  "total": 621,
+  "false alarms": 9,
+  "negatives": 835,
+  "found %": 98.1,
+  "false alarm %": 1.1
+ },
+ "tE_within_25pct": 0.91,
+ "versions": {
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "scikit-learn": "1.6.1",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "astropy": "7.2.3"
+ }
+}

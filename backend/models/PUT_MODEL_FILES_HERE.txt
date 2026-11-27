@@ -1,0 +1,4 @@
+Unzip app_export.zip (made by notebook Step 31, saved in MyDrive/CosmicData/results/) into THIS folder.
+You should then have here:
+  cnn_model.keras   lstm_model.keras   mlp_model.keras   classic_models.joblib
+  examples.json     meta.json          requirements.txt
