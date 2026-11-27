@@ -1,9 +1,0 @@
-.git
-**/node_modules
-**/dist
-**/__pycache__
-**/.pytest_cache
-.env
-.env.*
-*.pem
-*.key
